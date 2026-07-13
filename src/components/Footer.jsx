@@ -1,10 +1,9 @@
-import { FaDiscord, FaTwitter, FaYoutube, FaMedium } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 const socialLinks = [
-  { href: "https://discord.com", icon: <FaDiscord /> },
-  { href: "https://twitter.com", icon: <FaTwitter /> },
-  { href: "https://youtube.com", icon: <FaYoutube /> },
-  { href: "https://medium.com", icon: <FaMedium /> },
+  { href: "https://github.com/NguituiRyan", icon: <FaGithub /> },
+  { href: "https://www.linkedin.com/company/angawatch", icon: <FaLinkedin /> },
+  { href: "mailto:nguitui.kamau@gmail.com", icon: <FaEnvelope /> },
 ];
 
 const Footer = () => {
@@ -12,7 +11,7 @@ const Footer = () => {
     <footer className="w-screen bg-[#5542ff] py-4 text-black">
       <div className="container mx-auto flex flex-col items-center justify-between gap-4 px-4 md:flex-row">
         <p className="text-center text-sm font-light md:text-left">
-          ©Nova 2024. All rights reserved
+          ©Ryan Nguitui 2026. All rights reserved
         </p>
 
         <div className="flex justify-center gap-4  md:justify-start">
@@ -30,10 +29,12 @@ const Footer = () => {
         </div>
 
         <a
-          href="#privacy-policy"
+          href="https://github.com/adrianhajdin/award-winning-website"
+          target="_blank"
+          rel="noopener noreferrer"
           className="text-center text-sm font-light hover:underline md:text-right"
         >
-          Privacy Policy
+          built on adrianhajdin/award-winning-website
         </a>
       </div>
     </footer>

@@ -49,12 +49,12 @@ const FloatingImage = () => {
     <div id="story" className="min-h-dvh w-screen bg-black text-blue-50">
       <div className="flex size-full flex-col items-center py-10 pb-24">
         <p className="font-general text-sm uppercase md:text-[10px]">
-          the multiversal ip world
+          the journey so far
         </p>
 
         <div className="relative size-full">
           <AnimatedTitle
-            title="the st<b>o</b>ry of <br /> a hidden real<b>m</b>"
+            title="from fl<b>o</b>od alerts <br /> to smart f<b>a</b>rms"
             containerClass="mt-5 pointer-events-none mix-blend-difference relative z-10"
           />
 
@@ -67,8 +67,8 @@ const FloatingImage = () => {
                   onMouseLeave={handleMouseLeave}
                   onMouseUp={handleMouseLeave}
                   onMouseEnter={handleMouseLeave}
-                  src="/img/entrance.webp"
-                  alt="entrance.webp"
+                  src="img/photos/farmland-green.jpg"
+                  alt="Lush green farmland stretching across the Kenyan highlands"
                   className="object-contain"
                 />
               </div>
@@ -106,17 +106,54 @@ const FloatingImage = () => {
         <div className="-mt-80 flex w-full justify-center md:-mt-64 md:me-44 md:justify-end">
           <div className="flex h-full w-fit flex-col items-center md:items-start">
             <p className="mt-3 max-w-sm text-center font-circular-web text-violet-50 md:text-start">
-              Where realms converge, lies Zentry and the boundless pillar.
-              Discover its secrets and shape your fate amidst infinite
-              opportunities.
+              One name, three eras. AngaWatch started as a flood early-warning
+              dashboard, grew into a community water and solar energy design,
+              and is now an AI smart greenhouse platform — built with Gitahi
+              Githinji on hardware and Neema Muru on IoT.
             </p>
 
-            <Button
-              id="realm-btn"
-              title="discover prologue"
-              containerClass="mt-5"
-            />
+            <a
+              href="https://www.linkedin.com/company/angawatch"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button
+                id="realm-btn"
+                title="angawatch on linkedin"
+                containerClass="mt-5"
+              />
+            </a>
           </div>
+        </div>
+
+        <div className="mt-20 w-full max-w-4xl px-5 md:px-10">
+          <p className="font-general text-[10px] uppercase tracking-widest text-blue-50/40">
+            recognition
+          </p>
+
+          <ul className="mt-6 grid grid-cols-1 gap-x-10 gap-y-5 font-general text-[10px] uppercase leading-relaxed tracking-wide text-blue-50/60 md:grid-cols-2">
+            <li>
+              kenya ai challenge 2026 — 2nd place in both the mercy corps
+              agrifin and neo4j tracks, 600+ applicants
+            </li>
+            <li>
+              africa youth skilling conference climate hackathon 2026 — 1st
+              place, ksh 70,000, 200+ teams
+            </li>
+            <li>
+              energy mentors &quot;power the community&quot; 2026 —
+              distinguished design award + $4,200, 231 teams from 16 countries
+              (community energy era)
+            </li>
+            <li>
+              red bull basement kenya 2026 — national finalist, top 15 of
+              3,000+ (flood early-warning era)
+            </li>
+            <li>
+              ieee ies east africa industrial innovation summit 2026 —
+              shortlisted
+            </li>
+          </ul>
         </div>
       </div>
     </div>

@@ -6,7 +6,12 @@ import { TiLocationArrow } from "react-icons/ti";
 
 import Button from "./Button";
 
-const navItems = ["Nexus", "Vault", "Prologue", "About", "Contact"];
+const navItems = [
+  { label: "Projects", href: "#projects" },
+  { label: "Journey", href: "#story" },
+  { label: "About", href: "#about" },
+  { label: "Contact", href: "#contact" },
+];
 
 const NavBar = () => {
   // State for toggling audio and visual indicator
@@ -69,16 +74,24 @@ const NavBar = () => {
     >
       <header className="absolute top-1/2 w-full -translate-y-1/2">
         <nav className="flex size-full items-center justify-between p-4">
-          {/* Logo and Product button */}
+          {/* Logo and GitHub button */}
           <div className="flex items-center gap-7">
-            <img src="/img/logo.png" alt="logo" className="w-10" />
+            <span className="special-font font-zentry text-2xl font-black text-blue-50">
+              RN
+            </span>
 
-            <Button
-              id="product-button"
-              title="Products"
-              rightIcon={<TiLocationArrow />}
-              containerClass="bg-blue-50 md:flex hidden items-center justify-center gap-1"
-            />
+            <a
+              href="https://github.com/NguituiRyan"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button
+                id="product-button"
+                title="GitHub"
+                rightIcon={<TiLocationArrow />}
+                containerClass="bg-blue-50 md:flex hidden items-center justify-center gap-1"
+              />
+            </a>
           </div>
 
           {/* Navigation Links and Audio Button */}
@@ -87,10 +100,10 @@ const NavBar = () => {
               {navItems.map((item, index) => (
                 <a
                   key={index}
-                  href={`#${item.toLowerCase()}`}
+                  href={item.href}
                   className="nav-hover-btn"
                 >
-                  {item}
+                  {item.label}
                 </a>
               ))}
             </div>
